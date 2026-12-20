@@ -1,4 +1,4 @@
-# Changelog
+# 📝 Changelog
 
 Here are listed all the meaningfull changes done on **`nmk-vscode`** since version 1.0
 
@@ -8,18 +8,35 @@ Only interface and important behavior changes are listed here.
 The fully detailed changelog is also available on [Github](https://github.com/dynod/nmk-vscode/releases)
 ```
 
-## Release 1.4.X
+## Release 2.0
+
+### Supported python versions
+
+- Added support for <font color="green">Python 3.15</font>
+
+### Breaking changes
+
+- Removed support for <font color="red">Python 3.10</font>
+- Removed [buildenv](https://buildenv.readthedocs.io/en/stable/) (1.X) extension for **VS Code** shell integration
+
+---
+
+## Release 1.4
 
 - Change documentation template
 - Add buildenv 2.0 install template preliminary support
 
-## Release 1.2.0
+---
+
+## Release 1.2
 
 - Update for buildenv 2 handling:
   - terminal integration in settings
   - nmk tasks for setup/build/tests
 
-## Release 1.1.0
+---
+
+## Release 1.1
 
 - Update generated settings:
   - disable environment activation in terminal (since it's already handled by buildenv integration)
