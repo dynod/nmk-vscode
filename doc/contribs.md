@@ -1,4 +1,4 @@
-# Contributions
+# 🤝 Contributions
 
 The **`nmk-vscode`** plugin contributes to **`nmk`** features as described below.
 

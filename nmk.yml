@@ -27,8 +27,6 @@ config:
     project:
       description: VSCode plugin for nmk build system
       entry-points:
-        buildenv_init: # buildenv <2 extension
-          nmk-vscode: nmk_vscode._buildenv.legacy:BuildEnvInit
         buildenv_extension: # buildenv >=2 extension
           nmk-vscode: nmk_vscode._buildenv.extension:NmkVsCodeBuildEnvExtension
         buildenv_template: # buildenv >=2 template

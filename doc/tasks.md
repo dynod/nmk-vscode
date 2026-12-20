@@ -1,4 +1,4 @@
-# Tasks
+# 🛠️ Tasks
 
 The **`nmk-vscode`** plugin defines the tasks described below.
 

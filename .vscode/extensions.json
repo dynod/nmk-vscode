@@ -4,7 +4,6 @@
         "tamasfe.even-better-toml",
         "charliermarsh.ruff",
         "ms-python.python",
-        "ms-vscode.live-server",
         "jebbs.plantuml",
         "esbenp.prettier-vscode",
         "eamodio.gitlens",
