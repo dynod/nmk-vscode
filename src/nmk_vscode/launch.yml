@@ -2,6 +2,9 @@ config:
   # Generated VSCode launch configs file
   vscodeLaunch: ${vscodeFolder}/launch.json
 
+  # VSCode launch configs file generation enablement
+  vscodeLaunchEnabled: true
+
   # List of VSCode launch configs files to be merged
   vscodeLaunchFiles: []
 
@@ -11,7 +14,7 @@ tasks:
     description: Generate VSCode launch configurations
     emoji: ":laptop_computer:.:rocket:"
     appendToDeps: setup
-    if: ${vscodeLaunchFiles}
+    if: ${vscodeLaunchEnabled}
     deps:
       - vs.folder
     input: ${vscodeLaunchFiles}

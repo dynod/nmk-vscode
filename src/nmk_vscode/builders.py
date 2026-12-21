@@ -135,4 +135,4 @@ class ExtensionsBuilder(JsonTemplateBuilder):
 
         :param names: Extension names to be added in the generated file
         """
-        self.build_json([], {"recommendations": names})
+        self.build_json(self.inputs, {})

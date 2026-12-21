@@ -58,6 +58,20 @@ Dictionary of VSCode settings items to be merged into the target {ref}`${vscodeS
 
 ---
 
+(vscodeSettingsEnabled)=
+
+### **`vscodeSettingsEnabled`** -- VSCode settings enablement
+
+| Type | Default value |
+| ---- | ------------- |
+| bool | true          |
+
+This is the enablement flag for {ref}`vs.settings<vs.settings>` file generation task.
+
+_<span style="color:green">Added in version 2.0.0</span>_
+
+---
+
 ## Extensions
 
 ---
@@ -71,6 +85,34 @@ Dictionary of VSCode settings items to be merged into the target {ref}`${vscodeS
 | str  | {ref}`${vscodeFolder}<vscodeFolder>`/extensions.json |
 
 This is the generated [VSCode workspace recommended extensions file](https://code.visualstudio.com/docs/editor/extension-marketplace#_workspace-recommended-extensions).
+
+---
+
+(vscodeExtensionsTemplate)=
+
+### **`vscodeExtensionsTemplate`** -- VSCode recommended extensions template file
+
+| Type | Default value                                  |
+| ---- | ---------------------------------------------- |
+| str  | "${BASEDIR}/\_templates/extensions.json.jinja" |
+
+This is the template file for generated VS Code recommended extensions file.
+
+_<span style="color:green">Added in version 2.0.0</span>_
+
+---
+
+(vscodeExtensionsEnabled)=
+
+### **`vscodeExtensionsEnabled`** -- VSCode recommended extensions enablement
+
+| Type | Default value |
+| ---- | ------------- |
+| bool | true          |
+
+This is the enablement flag for {ref}`vs.extensions<vs.extensions>` file generation task.
+
+_<span style="color:green">Added in version 2.0.0</span>_
 
 ---
 
@@ -118,13 +160,27 @@ _<span style="color:orange">Changed in version 1.4.4</span>_ -- Previous value w
 
 (vscodeTaskTemplate)=
 
-### **`vscodeTaskTemplate`** -- nmk task template file
+### **`vscodeTaskTemplate`** -- VSCode task template file
 
 | Type | Default value                             |
 | ---- | ----------------------------------------- |
 | str  | "${BASEDIR}/\_templates/tasks.json.jinja" |
 
-This is the template file for generated nmk tasks.
+This is the template file for generated VS Code tasks file.
+
+---
+
+(vscodeTasksEnabled)=
+
+### **`vscodeTasksEnabled`** -- VSCode task enablement
+
+| Type | Default value |
+| ---- | ------------- |
+| bool | true          |
+
+This is the enablement flag for {ref}`vs.tasks<vs.tasks>` file generation task.
+
+_<span style="color:green">Added in version 2.0.0</span>_
 
 ---
 
@@ -203,3 +259,17 @@ This is the generated [VSCode workspace launch configurations file](https://code
 | List[str] | []            |
 
 This is a list of VSCode launch configuration files to be merged into the target {ref}`${vscodeLaunch}<vscodeLaunch>` generated one.
+
+---
+
+(vscodeLaunchEnabled)=
+
+### **`vscodeLaunchEnabled`** -- VSCode launch configurations enablement
+
+| Type | Default value |
+| ---- | ------------- |
+| bool | true          |
+
+This is the enablement flag for {ref}`vs.launch<vs.launch>` file generation task.
+
+_<span style="color:green">Added in version 2.0.0</span>_
