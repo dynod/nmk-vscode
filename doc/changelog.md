@@ -20,6 +20,7 @@ The fully detailed changelog is also available on [Github](https://github.com/dy
 - Removed [buildenv](https://buildenv.readthedocs.io/en/stable/) extension for [VSCode shell integration script](https://code.visualstudio.com/docs/terminal/shell-integration) execution in spaned shells
 - Removed **vscodeSetupTaskFile** config item
 - Removed **setup** VSCode task, which was automatically triggered on VSCode launch
+- Drop legacy [buildenv](https://buildenv.readthedocs.io/en/stable/) shell support in terminal configurations
 
 ### Config items
 
