@@ -21,6 +21,14 @@ The fully detailed changelog is also available on [Github](https://github.com/dy
 - Removed **vscodeSetupTaskFile** config item
 - Removed **setup** VSCode task, which was automatically triggered on VSCode launch
 
+### Config items
+
+- Added **{ref}`${vscodeExtensionsTemplate}<vscodeExtensionsTemplate>`** item to configure used template for **extensions.json** file generation
+- Added **{ref}`${vscodeTasksEnabled}<vscodeTasksEnabled>`** item to enable/disable {ref}`vs.tasks<vs.tasks>` file generation task
+- Added **{ref}`${vscodeExtensionsEnabled}<vscodeExtensionsEnabled>`** item to enable/disable {ref}`vs.extensions<vs.extensions>` file generation task
+- Added **{ref}`${vscodeLaunchEnabled}<vscodeLaunchEnabled>`** item to enable/disable {ref}`vs.launch<vs.launch>` file generation task
+- Added **{ref}`${vscodeSettingsEnabled}<vscodeSettingsEnabled>`** item to enable/disable {ref}`vs.settings<vs.settings>` file generation task
+
 ### VS Code tasks
 
 - Added **nmk setup** and **nmk package** manual tasks, runnable from the **Terminal > Run Task...** menu

@@ -1,0 +1,5 @@
+{
+    "recommendations": [{% for ext in vscodeExtensionsNames %}{% if loop.index > 1 %},{% endif %}
+        "{{ext}}"{% endfor %}
+    ]
+}

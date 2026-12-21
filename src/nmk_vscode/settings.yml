@@ -12,6 +12,9 @@ config:
   # Dict of VSCode settings items to be merged
   vscodeSettingsItems: {}
 
+  # VSCode settings file generation enablement
+  vscodeSettingsEnabled: true
+
 tasks:
   # Create VSCode folder
   vs.folder:
@@ -26,6 +29,7 @@ tasks:
   vs.settings:
     description: Generate VSCode settings
     emoji: ":laptop_computer:.:toolbox:"
+    if: ${vscodeSettingsEnabled}
     appendToDeps: setup
     deps:
       - vs.folder

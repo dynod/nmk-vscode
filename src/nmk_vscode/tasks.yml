@@ -2,6 +2,9 @@ config:
   # Generated VSCode tasks file
   vscodeTasks: ${vscodeFolder}/tasks.json
 
+  # VSCode tasks file generation enablement
+  vscodeTasksEnabled: true
+
   # Template for nmk specific tasks
   vscodeTaskTemplate: ${BASEDIR}/_templates/tasks.json.jinja
 
@@ -36,6 +39,7 @@ tasks:
   vs.tasks:
     description: Generate VSCode tasks
     emoji: ":laptop_computer:.:hammer_and_wrench: "
+    if: ${vscodeTasksEnabled}
     appendToDeps: setup
     deps:
       - vs.folder

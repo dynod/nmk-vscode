@@ -2,6 +2,12 @@ config:
   # Generated VSCode recommended extensions file
   vscodeExtensions: ${vscodeFolder}/extensions.json
 
+  # VSCode recommended extensions file generation enablement
+  vscodeExtensionsEnabled: true
+
+  # VSCode recommended extensions template
+  vscodeExtensionsTemplate: ${BASEDIR}/_templates/extensions.json.jinja
+
   # List of VSCode extensions to be recommended
   vscodeExtensionsNames: ["esbenp.prettier-vscode"]
 
@@ -11,10 +17,10 @@ tasks:
     description: Generate VSCode recommended extensions
     emoji: ":laptop_computer:.:electric_plug:"
     appendToDeps: setup
-    if: ${vscodeExtensionsNames}
+    if: ${vscodeExtensionsEnabled}
     deps:
       - vs.folder
-    input: ${BASEDIR}/extensions.yml
+    input: ${vscodeExtensionsTemplate}
     output: ${vscodeExtensions}
     params:
       names: ${vscodeExtensionsNames}
