@@ -18,6 +18,12 @@ The fully detailed changelog is also available on [Github](https://github.com/dy
 
 - Removed support for <font color="red">Python 3.10</font>
 - Removed [buildenv](https://buildenv.readthedocs.io/en/stable/) extension for [VSCode shell integration script](https://code.visualstudio.com/docs/terminal/shell-integration) execution in spaned shells
+- Removed **vscodeSetupTaskFile** config item
+- Removed **setup** VSCode task, which was automatically triggered on VSCode launch
+
+### VS Code tasks
+
+- Added **nmk setup** and **nmk package** manual tasks, runnable from the **Terminal > Run Task...** menu
 
 ---
 
