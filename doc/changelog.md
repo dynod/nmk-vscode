@@ -17,7 +17,7 @@ The fully detailed changelog is also available on [Github](https://github.com/dy
 ### Breaking changes
 
 - Removed support for <font color="red">Python 3.10</font>
-- Removed [buildenv](https://buildenv.readthedocs.io/en/stable/) (1.X) extension for **VS Code** shell integration
+- Removed [buildenv](https://buildenv.readthedocs.io/en/stable/) extension for [VSCode shell integration script](https://code.visualstudio.com/docs/terminal/shell-integration) execution in spaned shells
 
 ---
 

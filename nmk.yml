@@ -7,7 +7,7 @@ refs:
   - src/nmk_vscode/plugin.yml
   - <workspace>/shared.yml
   - workspace:
-      local: ../../../../shared
+      local: ../../shared
       remote: github://dynod/workspace/main/shared
 
 # Python path for locally defined tasks
@@ -27,8 +27,6 @@ config:
     project:
       description: VSCode plugin for nmk build system
       entry-points:
-        buildenv_extension: # buildenv >=2 extension
-          nmk-vscode: nmk_vscode._buildenv.extension:NmkVsCodeBuildEnvExtension
         buildenv_template: # buildenv >=2 template
           nmk.vscode: nmk_vscode._buildenv.template:NmkVsCodeProjectTemplate
     tool:
@@ -36,7 +34,6 @@ config:
         run:
           omit:
             - src/nmk_vscode/_templates/*
-            - src/nmk_vscode/_buildenv/extension.py
             - src/nmk_vscode/_buildenv/template.py
 
   # Github issues logged in nmk project
