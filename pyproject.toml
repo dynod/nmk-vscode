@@ -40,9 +40,6 @@ Homepage = "https://github.com/dynod/nmk-vscode"
 Repository = "https://github.com/dynod/nmk-vscode"
 Issues = "https://github.com/dynod/nmk/issues?q=is%3Aopen+is%3Aissue+label%3Aplugin%3Avscode"
 
-[project.entry-points.buildenv_extension]
-nmk-vscode = "nmk_vscode._buildenv.extension:NmkVsCodeBuildEnvExtension"
-
 [project.entry-points.buildenv_template]
 "nmk.vscode" = "nmk_vscode._buildenv.template:NmkVsCodeProjectTemplate"
 
@@ -119,4 +116,4 @@ data_file = "out/.coverage"
 concurrency = ["thread"]
 disable_warnings = ["no-data-collected"]
 branch = true
-omit = ["src/tests/*", "src/nmk_vscode/_templates/*", "src/nmk_vscode/_buildenv/extension.py", "src/nmk_vscode/_buildenv/template.py"]
+omit = ["src/tests/*", "src/nmk_vscode/_templates/*", "src/nmk_vscode/_buildenv/template.py"]
