@@ -10,32 +10,20 @@
     "terminal.integrated.defaultProfile.windows": "Git Bash",
     "terminal.integrated.profiles.linux": {
         "bash": {
-            "args": [{% if backendLegacy %}
-                "--init-file",
-                ".buildenv/shell.sh"{% else %}
-                "./buildenv.sh",
-                "shell"{% endif %}
-            ]
+            "args": ["./buildenv.sh", "shell"]
         }
     },
     "terminal.integrated.profiles.windows": {
         "Git Bash": {
-            "args": [{% if backendLegacy %}
-                "--init-file",
-                ".buildenv/shell.sh"{% else %}
-                "./buildenv.sh",
-                "shell"{% endif %}
-            ]
+            "args": ["./buildenv.sh", "shell"]
         },
         "Command Prompt": {
-            "args": [{% if backendLegacy %}
-                "/k",
-                ".buildenv\\shell.cmd"{% else %}
+            "args": [
                 "/c",
                 "buildenv.cmd",
                 "shell",
                 "--shell",
-                "cmd"{% endif %}
+                "cmd"
             ]
         }
     },
