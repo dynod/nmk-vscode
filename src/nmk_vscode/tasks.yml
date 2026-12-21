@@ -5,22 +5,22 @@ config:
   # Template for nmk specific tasks
   vscodeTaskTemplate: ${BASEDIR}/_templates/tasks.json.jinja
 
-  # Setup task input file
-  vscodeSetupTaskFile: ${BASEDIR}/_templates/setup.json.jinja
-
   # List of VSCode tasks additional files to be merged
   vscodeTasksFiles:
     - ${vscodeTaskTemplate}
-    - ${vscodeSetupTaskFile}
 
   # List of "nmk" specific tasks to generate
   vscodeNmkTasks:
+    setup:
+      group: build
     build:
       group: build
     clean:
       group: build
     tests:
       group: test
+    package:
+      group: build
 
   # List of shell tasks to generate
   vscodeShellTasks: {}
