@@ -34,6 +34,10 @@ The fully detailed changelog is also available on [Github](https://github.com/dy
 
 - Added **nmk setup** and **nmk package** manual tasks, runnable from the **Terminal > Run Task...** menu
 
+### VS Code terminals
+
+- Added separated **"(buildenv)"** tagged terminals (instead of overriding default system terminals).<br>These terminals are still enabled as the default ones, but system terminals (which don't load the **buildenv** loading script) are still available for "out of venv" operations.
+
 ---
 
 ## Release 1.4
