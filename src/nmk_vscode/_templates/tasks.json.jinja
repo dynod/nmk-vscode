@@ -3,8 +3,9 @@
     "tasks": [{% for name in nmkTasks.keys() %}
     {% if loop.index > 1 %},{% endif %}{
             "label": "nmk {{ name }}",
-            "type": "shell",
-            "command": "nmk {{ name }}",
+            "type": "process",
+            "command": "{{ backendCommand }}",
+            "args": [ {% for arg in backendArgs %}"{{arg}}",{% endfor %} "{{name}}" ],
             "group": {% if name in defaultTasks %}{
                 "kind": "{{ nmkTasks[name].group }}",
                 "isDefault": true
