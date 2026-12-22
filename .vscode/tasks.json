@@ -4,8 +4,13 @@
     "tasks": [
         {
             "label": "nmk setup",
-            "type": "shell",
-            "command": "nmk setup",
+            "type": "process",
+            "command": "uv",
+            "args": [
+                "run",
+                "nmk",
+                "setup"
+            ],
             "group": "build",
             "runOptions": {
                 "runOn": "default"
@@ -21,8 +26,13 @@
         },
         {
             "label": "nmk build",
-            "type": "shell",
-            "command": "nmk build",
+            "type": "process",
+            "command": "uv",
+            "args": [
+                "run",
+                "nmk",
+                "build"
+            ],
             "group": {
                 "kind": "build",
                 "isDefault": true
@@ -41,8 +51,13 @@
         },
         {
             "label": "nmk clean",
-            "type": "shell",
-            "command": "nmk clean",
+            "type": "process",
+            "command": "uv",
+            "args": [
+                "run",
+                "nmk",
+                "clean"
+            ],
             "group": "build",
             "runOptions": {
                 "runOn": "default"
@@ -58,8 +73,13 @@
         },
         {
             "label": "nmk tests",
-            "type": "shell",
-            "command": "nmk tests",
+            "type": "process",
+            "command": "uv",
+            "args": [
+                "run",
+                "nmk",
+                "tests"
+            ],
             "group": {
                 "kind": "test",
                 "isDefault": true
@@ -78,8 +98,13 @@
         },
         {
             "label": "nmk package",
-            "type": "shell",
-            "command": "nmk package",
+            "type": "process",
+            "command": "uv",
+            "args": [
+                "run",
+                "nmk",
+                "package"
+            ],
             "group": "build",
             "runOptions": {
                 "runOn": "default"

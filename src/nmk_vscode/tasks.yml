@@ -52,4 +52,5 @@ tasks:
       default_tasks:
         - ${vscodeDefaultBuildTask}
         - ${vscodeDefaultTestTask}
+      backend_wrapper: ${backendWrapper}
     builder: nmk_vscode.builders.TasksBuilder

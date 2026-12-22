@@ -104,7 +104,7 @@ class TasksBuilder(JsonTemplateBuilder):
     Builder for **vs.tasks** task
     """
 
-    def build(self, nmk_tasks: dict[str, Any], shell_tasks: dict[str, Any], default_tasks: list[str]):  # type: ignore
+    def build(self, nmk_tasks: dict[str, Any], shell_tasks: dict[str, Any], default_tasks: list[str], backend_wrapper: str):  # type: ignore
         """
         Build logic: merge provided automated tasks files, then add generated nmk automated tasks
 
@@ -113,6 +113,7 @@ class TasksBuilder(JsonTemplateBuilder):
         :param nmk_tasks: Dictionary for nmk tasks definitions
         :param shell_tasks: Dictionary for shell tasks definitions
         :param default_tasks: List of default tasks to be identified as such in generated file
+        :param backend_wrapper: Command wrapper for current backend
         """
 
         # Handle default values in nmk tasks
@@ -120,8 +121,20 @@ class TasksBuilder(JsonTemplateBuilder):
             props["group"] = props.get("group", "build")
             props["runOn"] = props.get("runOn", "default")
 
+        # Prepare backend wrapper
+        full_backend_command = f"{backend_wrapper} nmk".split(" ")
+
         # Build with keyword
-        self.build_json(self.inputs, keywords={"nmkTasks": nmk_tasks, "shellTasks": shell_tasks, "defaultTasks": default_tasks})
+        self.build_json(
+            self.inputs,
+            keywords={
+                "nmkTasks": nmk_tasks,
+                "shellTasks": shell_tasks,
+                "defaultTasks": default_tasks,
+                "backendCommand": full_backend_command[0],
+                "backendArgs": full_backend_command[1:],
+            },
+        )
 
 
 class ExtensionsBuilder(JsonTemplateBuilder):
